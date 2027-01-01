@@ -1,0 +1,13 @@
+# Local configuration and user data
+config.py
+users.json
+users.json.tmp
+storage/
+test-sandbox/
+server.log
+
+# Runtime / development
+.venv/
+__pycache__/
+*.pyc
+projects/
